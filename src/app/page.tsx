@@ -112,6 +112,10 @@ export default function LandingPage() {
       textboxLayout="default"
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={true}
+      buttons={[
+        {
+          text: "View Full Menu",          href: "#"},
+      ]}
       products={[
         {
           id: "p1",          brand: "Coffee",          name: "Signature Cappuccino",          price: "$4.50",          rating: 5,
